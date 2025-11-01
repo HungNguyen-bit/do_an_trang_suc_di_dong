@@ -1,0 +1,17 @@
+\\ Trong widget build của login_screen.dart, bên trong Stack:
+ ...
+          // 1. Hình nền Trang sức
+          Positioned.fill(
+            child: Image.asset(
+             file:///D:/z5524770792429_c9cfefb867a35bf6f60895b3fd2e2610_9faaf6d1a6ef41b3b450b2653dbfca65.jpg
+              fit: BoxFit.cover, // Đảm bảo hình ảnh phủ kín màn hình
+              errorBuilder: (context, error, stackTrace) => Container(color: Colors.grey.shade900), // Xử lý lỗi nếu không tìm thấy ảnh
+            ),
+          ),
+          
+          // 2. Lớp phủ (Overlay) làm mờ
+          Positioned.fill(
+            child: Container(
+              color: Colors.black.withOpacity(0.6), 
+            ),
+          ),

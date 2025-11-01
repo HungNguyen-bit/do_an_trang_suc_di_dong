@@ -1,0 +1,42 @@
+name: di_dong_trang_suc
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  # FIX: Sửa lỗi SDK constraint (3.9.2 -> 3.0.0)
+  sdk: '>=3.0.0 <4.0.0' 
+
+dependencies:
+  qr_flutter: ^4.1.0
+  flutter:
+    sdk: flutter
+
+  # ... (Các gói Firebase giữ nguyên)
+  firebase_core: ^3.5.0
+  firebase_auth: ^5.2.0
+  cloud_firestore: ^5.4.0
+  firebase_storage: ^12.2.0
+  firebase_database: ^11.1.0
+
+  # ... (Các gói UI/Utility)
+  cupertino_icons: ^1.0.8
+  provider: ^6.1.2
+  intl: ^0.19.0
+  image_picker: ^1.1.2 
+  google_fonts: ^6.2.1 
+  cached_network_image: ^3.3.1 
+  flutter_slidable: ^3.0.1
+  
+ 
+  carousel_slider: ^5.0.0 
+  
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/payment/vietqr2.png
